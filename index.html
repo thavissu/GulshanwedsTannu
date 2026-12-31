@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulshan Weds Tannu | 19 April 2026</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel Decorative, Playfair Display, & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <script>
+        // Royal maroon, gold, and cream palette configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: '#6B1424',
+                        maroonDark: '#4A0C18',
+                        gold: '#D4AF37',
+                        goldLight: '#F4E7C1',
+                        goldDark: '#AA821C',
+                        cream: '#FDF8F2',
+                        creamDark: '#F6ECE0'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        royal: ['"Cinzel Decorative"', 'serif'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        /* Subtle royal dot pattern & card shadows */
+        body {
+            background-color: #FDF8F2;
+            background-image: radial-gradient(#D4AF37 0.6px, transparent 0.6px), radial-gradient(#D4AF37 0.6px, #FDF8F2 0.6px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        .royal-card-shadow {
+            box-shadow: 0 15px 40px -10px rgba(107, 20, 36, 0.15), 0 4px 12px -2px rgba(212, 175, 55, 0.2);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Background collage layer with soft royal vignettes */
+        .wedding-bg-layer {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+            opacity: 0.15;
+            filter: saturate(0.88) contrast(1.04);
+        }
+        .wedding-bg-tile {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            transform: scale(1.16);
+        }
+        .wedding-bg-vignette {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 50% 18%, rgba(253, 248, 242, 0.78), rgba(253, 248, 242, 0.94) 68%),
+                linear-gradient(180deg, rgba(74, 12, 24, 0.16) 0%, rgba(253, 248, 242, 0.88) 55%, rgba(74, 12, 24, 0.22) 100%);
+        }
+        .hero-photo-backdrop {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 22%;
+            transform: scale(1.16);
+            opacity: 0.24;
+            mix-blend-mode: luminosity;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="font-sans text-stone-800 antialiased selection:bg-maroon selection:text-goldLight min-h-screen flex flex-col relative">
+
+    <!-- Subtle Royal Background Photo Collage (BG_MEDIA with safe inline SVG fallbacks) -->
+    <div id="wedding-bg-collage" class="wedding-bg-layer grid grid-cols-2 md:grid-cols-4 gap-2 p-2" aria-hidden="true">
+        <img data-bg-key="couple" src="assets/couple.jpg" alt="" class="wedding-bg-tile rounded-2xl">
+        <img data-bg-key="bride" src="assets/bride.jpg" alt="" class="wedding-bg-tile rounded-2xl">
+        <img data-bg-key="groom" src="assets/groom.jpg" alt="" class="wedding-bg-tile rounded-2xl">
+        <img data-bg-key="couple" src="assets/couple.jpg" alt="" class="wedding-bg-tile rounded-2xl">
+    </div>
+    <div class="wedding-bg-vignette" aria-hidden="true"></div>
+
+    <!-- ===================================================================== -->
+    <!-- 1. PASSWORD LOCK SCREEN                                             -->
+    <!-- ===================================================================== -->
+    <div id="lock-screen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-maroonDark/95 backdrop-blur-md transition-opacity duration-500">
+        <div class="w-full max-w-md bg-cream rounded-3xl border-2 border-gold p-7 sm:p-10 royal-card-shadow text-center relative overflow-hidden">
+            <div class="w-16 h-16 border-t-4 border-l-4 border-gold/60 rounded-tl-2xl absolute top-3 left-3 pointer-events-none"></div>
+            <div class="w-16 h-16 border-t-4 border-r-4 border-gold/60 rounded-tr-2xl absolute top-3 right-3 pointer-events-none"></div>
+            <div class="w-16 h-16 border-b-4 border-l-4 border-gold/60 rounded-bl-2xl absolute bottom-3 left-3 pointer-events-none"></div>
+            <div class="w-16 h-16 border-b-4 border-r-4 border-gold/60 rounded-br-2xl absolute bottom-3 right-3 pointer-events-none"></div>
+
+            <div class="mx-auto w-14 h-14 rounded-full bg-maroon text-gold flex items-center justify-center mb-4 shadow-md border border-gold">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
+                </svg>
+            </div>
+
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-goldDark mb-1">Shubh Vivah</p>
+            <h1 class="font-royal text-2xl sm:text-3xl font-bold text-maroon tracking-wide">
+                Gulshan <span class="text-goldDark font-serif italic text-xl sm:text-2xl">&amp;</span> Tannu
+            </h1>
+            <p class="text-sm font-medium text-stone-600 mt-1">19 April 2026</p>
+
+            <div class="my-5 border-t border-gold/40"></div>
+
+            <p class="text-sm text-stone-700 leading-relaxed mb-5">
+                Parivar aur doston ke liye private wedding gallery. Photos aur videos dekhne ke liye कृपया family password dalein.
+            </p>
+
+            <form id="password-form" class="space-y-4">
+                <div class="relative">
+                    <input
+                        type="password"
+                        id="password-input"
+                        placeholder="Enter Family Password"
+                        required
+                        autocomplete="off"
+                        class="w-full px-4 py-3.5 rounded-xl bg-white border-2 border-gold/50 text-center text-maroon font-semibold tracking-wider placeholder-stone-400 focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/20 transition"
+                    >
+                    <button
+                        type="button"
+                        id="toggle-password-visibility"
+                        aria-label="Show or hide password"
+                        class="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-maroon p-1.5"
+                    >
+                        <svg id="eye-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <p id="password-error" class="hidden text-xs font-semibold text-red-600 bg-red-50 py-2 px-3 rounded-lg border border-red-200">
+                    Galat password! Kripya sahi family password dalein.
+                </p>
+
+                <button
+                    type="submit"
+                    class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-maroon to-maroonDark text-goldLight font-semibold tracking-wide shadow-lg hover:brightness-110 active:scale-[0.99] transition flex items-center justify-center gap-2 border border-gold/40"
+                >
+                    <span>Unlock Wedding Memories</span>
+                    <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                </button>
+            </form>
+
+            <p class="text-[11px] text-stone-400 mt-5">
+                Private Family &amp; Friends Portal • Curated with Love
+            </p>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 2. MAIN WEDDING GALLERY PORTAL                                      -->
+    <!-- ===================================================================== -->
+    <div id="main-portal" class="hidden flex-1 flex flex-col relative z-10">
+
+        <!-- Sticky Header -->
+        <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur-md border-b border-gold/40 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-maroon text-gold flex items-center justify-center border border-gold shadow-sm shrink-0">
+                        <span class="font-royal text-sm sm:text-base font-bold">G&amp;T</span>
+                    </div>
+                    <div>
+                        <span class="font-royal text-base sm:text-xl font-bold text-maroon block leading-tight">
+                            Gulshan Weds Tannu
+                        </span>
+                        <span class="text-[11px] sm:text-xs text-goldDark font-medium block">
+                            19 April 2026 • Family Portal
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Page Navigation Tabs (Desktop) -->
+                <nav class="hidden md:flex items-center gap-1.5 bg-creamDark/80 p-1.5 rounded-2xl border border-gold/40" aria-label="Primary sections">
+                    <button
+                        id="nav-wedding-btn"
+                        type="button"
+                        class="px-4 py-2 rounded-xl bg-maroon text-goldLight font-semibold text-xs sm:text-sm shadow-sm transition flex items-center gap-1.5"
+                    >
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        <span>Wedding Invitation</span>
+                    </button>
+                    <button
+                        id="nav-videos-btn"
+                        type="button"
+                        class="px-4 py-2 rounded-xl text-maroon hover:bg-white/70 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5"
+                    >
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        <span>Ceremony Videos</span>
+                    </button>
+                    <button
+                        id="nav-photos-btn"
+                        type="button"
+                        class="px-4 py-2 rounded-xl text-maroon hover:bg-white/70 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5"
+                    >
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        <span>Wedding Photos</span>
+                    </button>
+                </nav>
+
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button
+                        id="share-btn"
+                        type="button"
+                        class="px-3 py-2 sm:px-4 sm:py-2 rounded-xl bg-gold/20 hover:bg-gold/30 text-maroon font-semibold text-xs sm:text-sm border border-gold/60 transition flex items-center gap-1.5"
+                    >
+                        <svg class="w-4 h-4 text-maroon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                        </svg>
+                        <span>Copy Link</span>
+                    </button>
+
+                    <button
+                        id="lock-btn"
+                        type="button"
+                        title="Lock Portal"
+                        class="p-2 sm:px-3 sm:py-2 rounded-xl bg-stone-200/70 hover:bg-stone-300/70 text-stone-700 text-xs font-medium transition flex items-center gap-1"
+                    >
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                        <span class="hidden sm:inline">Lock</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Page Navigation Bar -->
+            <div class="md:hidden border-t border-gold/30 bg-creamDark/60 px-3 py-2 flex items-center justify-center gap-1.5 overflow-x-auto no-scrollbar">
+                <button
+                    id="mobile-nav-wedding-btn"
+                    type="button"
+                    class="flex-1 py-2 px-2.5 rounded-xl bg-maroon text-goldLight font-semibold text-[11px] shadow-sm transition flex items-center justify-center gap-1 whitespace-nowrap"
+                >
+                    <span>Invitation</span>
+                </button>
+                <button
+                    id="mobile-nav-videos-btn"
+                    type="button"
+                    class="flex-1 py-2 px-2.5 rounded-xl bg-white/80 text-maroon font-semibold text-[11px] border border-gold/40 transition flex items-center justify-center gap-1 whitespace-nowrap"
+                >
+                    <span>Videos</span>
+                </button>
+                <button
+                    id="mobile-nav-photos-btn"
+                    type="button"
+                    class="flex-1 py-2 px-2.5 rounded-xl bg-white/80 text-maroon font-semibold text-[11px] border border-gold/40 transition flex items-center justify-center gap-1 whitespace-nowrap"
+                >
+                    <span>Photos</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Toast Notification -->
+        <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+            <div class="bg-maroon text-goldLight px-5 py-3 rounded-2xl shadow-xl border border-gold flex items-center gap-2.5 text-sm font-medium">
+                <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span id="toast-message">Website link copied!</span>
+            </div>
+        </div>
+
+        <!-- Royal Hero Banner -->
+        <section class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
+            <div class="rounded-3xl bg-gradient-to-br from-maroon via-maroonDark to-[#33060F] text-cream p-6 sm:p-10 lg:p-12 border-2 border-gold/60 royal-card-shadow relative overflow-hidden">
+                <img data-bg-key="couple" src="assets/couple.jpg" alt="Gulshan and Tannu Wedding Backdrop" class="hero-photo-backdrop">
+                <div class="absolute inset-0 bg-gradient-to-t from-maroonDark/90 via-maroon/65 to-maroonDark/75 pointer-events-none"></div>
+                <div class="w-64 h-64 rounded-full border border-gold/20 absolute -top-24 -right-24 pointer-events-none"></div>
+                <div class="w-44 h-44 rounded-full border border-gold/20 absolute -bottom-20 -left-20 pointer-events-none"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto text-center">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/15 border border-gold/40 text-goldLight text-xs font-semibold tracking-widest uppercase mb-4">
+                        <span>19 April 2026</span>
+                        <span>•</span>
+                        <span>Save The Memories</span>
+                    </div>
+
+                    <h1 class="font-royal text-3xl sm:text-5xl lg:text-6xl font-bold text-goldLight tracking-wide leading-tight">
+                        Gulshan <span class="font-serif italic text-gold font-normal">Weds</span> Tannu
+                    </h1>
+
+                    <p class="mt-4 text-sm sm:text-base lg:text-lg text-cream/90 font-serif italic leading-relaxed max-w-2xl mx-auto">
+                        "Hamari shaadi ke khushnuma aur yaadgar palon me aapka dil se swagat hai. Yahan aap sabhi rasmon ke khaas photos aur videos dekh sakte hain."
+                    </p>
+
+                    <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                        <button type="button" data-switch-page="wedding" class="px-5 py-3 rounded-xl bg-gradient-to-r from-gold to-goldDark text-maroonDark font-bold text-sm shadow-lg hover:brightness-105 transition flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span>Shadi Card &amp; Karyakram</span>
+                        </button>
+                        <button type="button" data-switch-page="videos" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-goldLight font-semibold text-sm border border-gold/50 transition flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>Ceremony Videos</span>
+                        </button>
+                        <button type="button" data-switch-page="photos" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-goldLight font-semibold text-sm border border-gold/50 transition flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                            <span>Wedding Photos</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 1: DIGITAL WEDDING INVITATION & SCHEDULE (Shown First)           -->
+        <!-- ===================================================================== -->
+        <section id="invitation-page" class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10 flex-1">
+            <div class="bg-white/95 rounded-3xl border-2 border-gold/50 p-6 sm:p-8 lg:p-10 royal-card-shadow">
+
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <p class="text-xs sm:text-sm font-bold text-maroon tracking-widest">॥ श्री गणेशाय नमः ॥ • श्री पितृ देवाय नमः</p>
+                    <p class="text-xs sm:text-sm text-goldDark italic mt-1 font-serif">
+                        "विघ्न हरण मंगल करण श्री गणपति महाराज, प्रथम निमंत्रण आपको पूरण कीजो काज !!"
+                    </p>
+                    <div class="w-24 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto my-4"></div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon">
+                        Shubh Vivah Patrika &amp; Karyakram
+                    </h2>
+                    <p class="text-xs sm:text-sm text-stone-700 mt-2 leading-relaxed">
+                        परमपिता परमेश्वर एवं पितृ देव महाराज की असीम अनुकम्पा से <span class="font-semibold text-maroon">श्रीमती मंगली देवी एवं स्व. श्री रामलाल जी चौरा</span> अपने सुपौत्र के शुभ पाणिग्रहण संस्कार की पावन वेला पर पधार कर नवयुगल को अपने स्नेहिल आशीर्वाद की मृदुल ज्योत्सना से अभिसिंचित करने हेतु आपको सादर आमंत्रित करते हैं। हमारे उत्सुक नयन आपके स्वागत हेतु प्रतीक्षारत रहेंगे।
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+                    <div class="rounded-2xl bg-cream/80 border border-gold/40 p-5 sm:p-6 text-center relative">
+                        <span class="inline-block px-3 py-0.5 rounded-full bg-maroon/10 text-maroon text-[11px] font-bold uppercase tracking-wider mb-2">
+                            चि० वर (Groom)
+                        </span>
+                        <h3 class="font-royal text-2xl sm:text-3xl font-bold text-maroon">चि० गुलशन</h3>
+                        <p class="text-xs sm:text-sm font-medium text-stone-700 mt-2">
+                            सुपुत्र: <span class="font-semibold text-stone-900">श्रीमती चांदनी देवी एवं श्री सीताराम जी चौरा</span>
+                        </p>
+                        <p class="text-xs text-goldDark font-semibold mt-1">
+                            निवासी: मु.पो. आसपुरा (सीकर), राजस्थान
+                        </p>
+                    </div>
+
+                    <div class="rounded-2xl bg-cream/80 border border-gold/40 p-5 sm:p-6 text-center relative">
+                        <span class="inline-block px-3 py-0.5 rounded-full bg-maroon/10 text-maroon text-[11px] font-bold uppercase tracking-wider mb-2">
+                            आयु० वधू (Bride)
+                        </span>
+                        <h3 class="font-royal text-2xl sm:text-3xl font-bold text-maroon">आयु० तनू</h3>
+                        <p class="text-xs sm:text-sm font-medium text-stone-700 mt-2">
+                            सुपुत्री: <span class="font-semibold text-stone-900">श्रीमती ममता देवी एवं श्री बाबूलाल जी पचैरवाल</span>
+                        </p>
+                        <p class="text-xs text-goldDark font-semibold mt-1">
+                            निवासी: सांकली की ढाणी, कालवाड़ थाने के पास, जयपुर
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon text-center mb-4">
+                        शगुन के पल (Complete Wedding Itinerary)
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">05<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">पीला चावल (Pila Chawal)</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">05 अप्रैल 2026, दिन रविवार • प्रातः 11:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">15<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">बान (Baan)</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">15 अप्रैल 2026, दिन बुधवार • दोप. 12:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">17<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">हल्दी, मेहन्दी एवं महिला संगीत</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">17 अप्रैल 2026, दिन शुक्रवार • दोप. 3:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">18<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">चाक - भात (Chak - Bhat)</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">18 अप्रैल 2026, दिन शनिवार • दोप. 2:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">18<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">प्रीतिभोज (Pritibhoj)</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">18 अप्रैल 2026, दिन शनिवार • सायं 4:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-cream border border-gold/40 flex items-start gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-maroon text-goldLight flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">19<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-maroon text-sm sm:text-base">निकासी (Nikasi)</h4>
+                                <p class="text-xs text-stone-600 mt-0.5">19 अप्रैल 2026, दिन रविवार • दोप. 1:15 बजे</p>
+                            </div>
+                        </div>
+
+                        <div class="sm:col-span-2 lg:col-span-3 p-4 rounded-2xl bg-gradient-to-r from-maroon via-maroonDark to-maroon text-cream border border-gold flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-xl bg-gold text-maroonDark flex items-center justify-center font-bold text-xs text-center leading-tight shrink-0">19<br>Apr</div>
+                            <div>
+                                <h4 class="font-bold text-goldLight text-sm sm:text-base">नोट: शुभ बारात प्रस्थान (Barat Departure)</h4>
+                                <p class="text-xs sm:text-sm text-cream/95 mt-0.5">
+                                    बारात दिनांक <span class="font-semibold text-goldLight">19 अप्रैल 2026, रविवार को सायं 2:15 बजे</span> आसपुरा से कालवाड़ जयपुर के लिए प्रस्थान करेगी।
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                    <div class="rounded-2xl bg-cream/70 border border-gold/40 p-4 sm:p-5">
+                        <h4 class="font-bold text-maroon text-sm border-b border-gold/30 pb-1.5 mb-2">
+                            ननिहाल पक्ष (निवासी - अरणीया, चंदवाजी)
+                        </h4>
+                        <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                            स्व. श्रीराम जी, रामस्वरूप जी, कल्याण जी, सुमीत जी, रवि जी, हंसराज जी, लक्की जी, किशोर जी, शिम्भू जी, दिनेश जी, महेन्द्र जी, कैलाश जी, बंशीधर जी, शेरू जी, बबलू जी, विनोद जी, चिल्लू जी, रवि जी, गजेन्द्र जी, विजय जी निर्वाण।
+                        </p>
+                    </div>
+
+                    <div class="rounded-2xl bg-cream/70 border border-gold/40 p-4 sm:p-5 space-y-3">
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm border-b border-gold/30 pb-1.5 mb-1.5">
+                                बडभत्ती पक्ष (निवासी - अजीतगढ़, नांगल कोजू)
+                            </h4>
+                            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                बनवारी जी, शिम्भू जी, धारा सिंह जी, गोर्वधन जी डाबला।
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm border-b border-gold/30 pb-1.5 mb-1.5">
+                                बुआ-फुफाजी पक्ष
+                            </h4>
+                            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                बनारसी देवी - शिवदयाल जी • गुलाब देवी - स्व. सुवालाल जी
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-cream/70 border border-gold/40 p-4 sm:p-5">
+                        <h4 class="font-bold text-maroon text-sm border-b border-gold/30 pb-1.5 mb-2">
+                            जंवाई पक्ष
+                        </h4>
+                        <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                            लक्ष्मी - सीताराम जी • संतोष - हनुमान जी • निर्मला - महेन्द्र जी • संतोष (ज्योति) - दीपक जी • संगीता - स्व. प्रेम जी • अनिता - संजय जी • सीमा - सोनू जी
+                        </p>
+                    </div>
+
+                    <div class="rounded-2xl bg-cream/70 border border-gold/40 p-4 sm:p-5 space-y-2.5">
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm border-b border-gold/30 pb-1.5 mb-1.5">
+                                दर्शनाभिलाषी
+                            </h4>
+                            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                                घनश्याम, लालचन्द, सुरेन्द्र, सतवीर, पवन, अशोक, रोहित, मनीष, तनु, चेतन, किट्टू, बिट्टू, कार्तिक एवं समस्त चौरा परिवार व मित्रगण।
+                            </p>
+                        </div>
+                        <div class="pt-1 text-xs text-stone-700">
+                            <span class="font-bold text-maroon">विनीत:</span> अविनाश, विशाल • <span class="font-bold text-maroon">स्वागतोत्सुक:</span> अंसू, अविनाश, विशाल चौरा, आसपुरा (सीकर)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl bg-creamDark/80 border border-gold/50 p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+                    <div class="space-y-1.5">
+                        <p class="text-xs sm:text-sm text-maroon font-serif italic">
+                            <span class="font-bold not-italic">बाल आग्रह:</span> "नन्हे-नन्हे पांव हमारे कैसे आएं बुलाने को, हमारे घर में है शादी में भूल न जाना आने को..." — <span class="font-semibold text-stone-800 not-italic">पायल, मानवी, जानवी, कंचन, रितिका, किट्टू, बिट्टू, कार्तिक, प्रियांशी, जियांशी, अनिता, हिमांश</span>
+                        </p>
+                        <p class="text-xs text-stone-700">
+                            <span class="font-bold text-maroon">प्रेषक:</span> कमल कुमार, सीताराम चौरा • मु.पो. आसपुरा (सीकर) <span class="text-stone-500">(विशेष आग्रह: कृपया इस निमंत्रण पत्र को ही प्रत्यक्ष मिलन मानकर व्यक्तिगत बुलावे की मान्यता प्रदान करें।)</span>
+                        </p>
+                    </div>
+                    <div class="shrink-0 flex flex-wrap items-center justify-center gap-2">
+                        <a href="tel:9929112632" class="px-3.5 py-2 rounded-xl bg-maroon text-goldLight text-xs font-semibold hover:brightness-110 transition">
+                            📞 9929112632
+                        </a>
+                        <a href="tel:9636757602" class="px-3.5 py-2 rounded-xl bg-maroon text-goldLight text-xs font-semibold hover:brightness-110 transition">
+                            📞 9636757602
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-gold/30 flex flex-wrap items-center justify-center gap-3">
+                    <button
+                        type="button"
+                        data-switch-page="videos"
+                        class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-maroon to-maroonDark text-goldLight font-bold text-sm shadow-lg hover:brightness-110 transition inline-flex items-center gap-2 border border-gold/50"
+                    >
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        <span>Ceremony Videos Dekhein &rarr;</span>
+                    </button>
+                    <button
+                        type="button"
+                        data-switch-page="photos"
+                        class="px-6 py-3.5 rounded-2xl bg-white hover:bg-creamDark text-maroon font-bold text-sm shadow-sm transition inline-flex items-center gap-2 border border-gold/60"
+                    >
+                        <span>Wedding Photos Album &rarr;</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 2: VIDEO GALLERY SECTION (No 'All Videos', Default: 'Intro')   -->
+        <!-- ===================================================================== -->
+        <main id="videos-page" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10 flex-1">
+            <div class="mb-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+                    <div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon">
+                            Wedding Video Folders
+                        </h2>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+                            Kisi bhi rasm (folder) par click karke uske videos dekhein
+                        </p>
+                    </div>
+                    <span id="video-count-badge" class="self-start sm:self-auto text-xs font-semibold px-3 py-1.5 rounded-full bg-maroon/10 text-maroon border border-maroon/20">
+                        Showing 5 Videos
+                    </span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-5">
+                    <div class="relative flex-1 max-w-md">
+                        <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                        </svg>
+                        <input
+                            type="text"
+                            id="video-search-input"
+                            placeholder="Video ka naam ya rasm khojein (e.g. Ring Ceremony, Barat)..."
+                            class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-gold/50 text-sm text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-maroon/40 focus:border-maroon transition"
+                        >
+                    </div>
+
+                    <button
+                        id="whatsapp-share-btn"
+                        type="button"
+                        class="px-4 py-2.5 rounded-xl bg-[#1E8E3E] hover:bg-[#187733] text-white font-semibold text-xs sm:text-sm shadow-sm active:scale-95 transition flex items-center justify-center gap-2 shrink-0"
+                    >
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.333.996.845.845l3.032-.892A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+                        </svg>
+                        <span>WhatsApp Par Bhejein</span>
+                    </button>
+                </div>
+
+                <div id="video-category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2"></div>
+            </div>
+
+            <div id="video-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <div id="video-empty-state" class="hidden text-center py-16 px-4 bg-white/80 rounded-3xl border border-gold/40">
+                <div class="w-16 h-16 mx-auto rounded-full bg-creamDark text-goldDark flex items-center justify-center mb-3">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h3 class="font-serif text-xl font-bold text-maroon">Is Folder Me Abhi Video Upload Nahi Hua Hai</h3>
+                <p class="text-sm text-stone-600 mt-1 max-w-md mx-auto">
+                    Jald hi is rasm ke yaadgar videos yahan upload kiye jayenge. Tab tak aap 'Intro' ya doosre folders ke videos dekh sakte hain.
+                </p>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-gold/30 flex flex-wrap items-center justify-center gap-3">
+                <button
+                    type="button"
+                    data-switch-page="photos"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-maroon text-goldLight font-semibold text-sm border border-gold/60 shadow-sm transition hover:brightness-110"
+                >
+                    <span>Wedding Photos Dekhein</span>
+                    <span>&rarr;</span>
+                </button>
+                <button
+                    type="button"
+                    data-switch-page="wedding"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-creamDark text-maroon font-semibold text-sm border border-gold/60 shadow-sm transition"
+                >
+                    <span>Shubh Vivah Patrika Dekhein</span>
+                    <span>&rarr;</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 3: WEDDING PHOTOS GALLERY (Named Sub-Folders + Lightbox)       -->
+        <!-- ===================================================================== -->
+        <section id="photos-page" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10 flex-1">
+            <div class="mb-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+                    <div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon">
+                            Wedding Photo Folders
+                        </h2>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+                            Alag-alag folders se tasveerein chunein aur full-screen lightbox me dekhein
+                        </p>
+                    </div>
+                    <span id="photo-count-badge" class="self-start sm:self-auto text-xs font-semibold px-3 py-1.5 rounded-full bg-maroon/10 text-maroon border border-maroon/20">
+                        Showing 0 Photos
+                    </span>
+                </div>
+
+                <!-- Photo Search Input -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-5">
+                    <div class="relative flex-1 max-w-md">
+                        <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                        </svg>
+                        <input
+                            type="text"
+                            id="photo-search-input"
+                            placeholder="Photo caption ya folder khojein (e.g. Couple, Haldi, Barat)..."
+                            class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-gold/50 text-sm text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-maroon/40 focus:border-maroon transition"
+                        >
+                    </div>
+                    <p class="text-xs text-stone-500 self-center">
+                        Tip: Apni photos <code class="px-1.5 py-0.5 rounded bg-creamDark text-maroon font-mono">weddingPhotos</code> array me add karein.
+                    </p>
+                </div>
+
+                <!-- Named Photo Sub-Folder Tabs -->
+                <div id="photo-folder-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2"></div>
+            </div>
+
+            <!-- Photos Grid -->
+            <div id="photo-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- Empty State -->
+            <div id="photo-empty-state" class="hidden text-center py-16 px-4 bg-white/80 rounded-3xl border border-gold/40">
+                <div class="w-16 h-16 mx-auto rounded-full bg-creamDark text-goldDark flex items-center justify-center mb-3">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h3 class="font-serif text-xl font-bold text-maroon">Is Folder Me Koi Photo Nahi Mili</h3>
+                <p class="text-sm text-stone-600 mt-1 max-w-md mx-auto">
+                    Search clear karein ya "All Photos" folder select karke doosri tasveerein dekhein.
+                </p>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-gold/30 flex flex-wrap items-center justify-center gap-3">
+                <button
+                    type="button"
+                    data-switch-page="videos"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-creamDark text-maroon font-semibold text-sm border border-gold/60 shadow-sm transition"
+                >
+                    <span>Ceremony Videos Dekhein</span>
+                    <span>&rarr;</span>
+                </button>
+                <button
+                    type="button"
+                    data-switch-page="wedding"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-creamDark text-maroon font-semibold text-sm border border-gold/60 shadow-sm transition"
+                >
+                    <span>Shubh Vivah Patrika Dekhein</span>
+                    <span>&rarr;</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-maroonDark text-cream/80 border-t border-gold/40 py-6 mt-10 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="font-royal text-base sm:text-lg text-goldLight">Gulshan &amp; Tannu</p>
+                <p class="text-xs text-cream/60 mt-1">19 April 2026 • With Blessings of Family &amp; Elders</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 3. YOUTUBE VIDEO PLAYER MODAL                                         -->
+    <!-- ===================================================================== -->
+    <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/90 backdrop-blur-sm">
+        <div class="w-full max-w-4xl bg-stone-950 rounded-2xl sm:rounded-3xl border border-gold/50 overflow-hidden shadow-2xl">
+            <div class="px-4 py-3 sm:px-6 sm:py-4 bg-maroonDark border-b border-gold/30 flex items-center justify-between gap-4">
+                <div class="min-w-0">
+                    <span id="modal-category" class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-gold/20 text-goldLight mb-1">
+                        Category
+                    </span>
+                    <h3 id="modal-title" class="font-serif text-base sm:text-xl font-bold text-white truncate">
+                        Video Title
+                    </h3>
+                </div>
+                <button
+                    id="close-modal-btn"
+                    type="button"
+                    aria-label="Close video player"
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition shrink-0"
+                >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="relative w-full pt-[56.25%] bg-black">
+                <iframe
+                    id="youtube-iframe"
+                    class="absolute inset-0 w-full h-full"
+                    src=""
+                    title="Wedding Video Player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                ></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 4. FULL-SCREEN PHOTO LIGHTBOX MODAL (Prev / Next Navigation)        -->
+    <!-- ===================================================================== -->
+    <div id="photo-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/95 backdrop-blur-md">
+        <div class="w-full max-w-5xl bg-stone-950 rounded-2xl sm:rounded-3xl border border-gold/50 overflow-hidden shadow-2xl flex flex-col max-h-[92vh]">
+            <!-- Top Bar -->
+            <div class="px-4 py-3 sm:px-6 sm:py-4 bg-maroonDark border-b border-gold/30 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span id="lightbox-folder" class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-gold/20 text-goldLight">
+                            Folder
+                        </span>
+                        <span id="lightbox-counter" class="text-xs text-goldLight/80 font-medium">1 / 1</span>
+                    </div>
+                    <h3 id="lightbox-caption" class="font-serif text-sm sm:text-lg font-bold text-white truncate">
+                        Photo Caption
+                    </h3>
+                </div>
+                <button
+                    id="close-lightbox-btn"
+                    type="button"
+                    aria-label="Close photo lightbox"
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition shrink-0"
+                >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Image Stage with Prev / Next Buttons -->
+            <div class="relative flex-1 bg-black flex items-center justify-center p-3 sm:p-6 min-h-[260px] overflow-hidden">
+                <button
+                    id="lightbox-prev-btn"
+                    type="button"
+                    aria-label="Previous photo"
+                    class="absolute left-3 sm:left-5 z-10 w-11 h-11 rounded-full bg-maroon/85 hover:bg-gold text-goldLight hover:text-maroonDark border border-gold/60 flex items-center justify-center shadow-lg transition"
+                >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                    </svg>
+                </button>
+
+                <img
+                    id="lightbox-image"
+                    src=""
+                    alt=""
+                    class="max-h-[68vh] w-auto max-w-full object-contain rounded-xl shadow-2xl"
+                >
+
+                <button
+                    id="lightbox-next-btn"
+                    type="button"
+                    aria-label="Next photo"
+                    class="absolute right-3 sm:right-5 z-10 w-11 h-11 rounded-full bg-maroon/85 hover:bg-gold text-goldLight hover:text-maroonDark border border-gold/60 flex items-center justify-center shadow-lg transition"
+                >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 5. JAVASCRIPT LOGIC & MEDIA CONFIGURATIONS                          -->
+    <!-- ===================================================================== -->
+    <script>
+        // Safe inline SVG data-URI generator for royal fallbacks
+        function createRoyalFallbackDataUri(label, sublabel = "Gulshan & Tannu") {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+                <defs>
+                    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#4A0C18"/>
+                        <stop offset="55%" stop-color="#6B1424"/>
+                        <stop offset="100%" stop-color="#AA821C"/>
+                    </linearGradient>
+                </defs>
+                <rect width="800" height="600" fill="url(#g)"/>
+                <circle cx="400" cy="300" r="190" fill="none" stroke="#F4E7C1" stroke-opacity="0.35" stroke-width="3"/>
+                <circle cx="400" cy="300" r="155" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="2"/>
+                <text x="400" y="285" text-anchor="middle" fill="#F4E7C1" font-family="Georgia, serif" font-size="36" font-weight="bold">${sublabel}</text>
+                <text x="400" y="338" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="24">${label}</text>
+            </svg>`;
+            return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+        }
+
+        // Background collage configuration with local assets & safe SVG fallbacks
+        const BG_MEDIA = {
+            couple: {
+                src: "assets/couple.jpg",
+                fallback: createRoyalFallbackDataUri("19 April 2026")
+            },
+            bride: {
+                src: "assets/bride.jpg",
+                fallback: createRoyalFallbackDataUri("Shubh Vivah")
+            },
+            groom: {
+                src: "assets/groom.jpg",
+                fallback: createRoyalFallbackDataUri("Royal Memories")
+            }
+        };
+
+        document.querySelectorAll("[data-bg-key]").forEach((img) => {
+            const key = img.getAttribute("data-bg-key");
+            const media = BG_MEDIA[key] || BG_MEDIA.couple;
+            img.onerror = function () {
+                this.onerror = null;
+                this.src = media.fallback;
+            };
+            img.src = media.src;
+        });
+
+        // Exact Wedding Ceremony Videos Catalog (No 'All Videos', default: 'Intro')
+        const weddingVideos = [
+            {
+                id: 1,
+                youtubeId: "LV0xBf3rgFM",
+                title: "Wedding Invitation & Intro - Part 1 | Gulshan & Tannu",
+                description: "Hamari kahani aur 19 April 2026 ke shubh vivah ki ek pyari jhalak.",
+                category: "Intro",
+                duration: "Intro 1"
+            },
+            {
+                id: 2,
+                youtubeId: "Q8pLC4Gw4_k",
+                title: "Shubh Vivah Teaser & Family Moments - Part 2",
+                description: "Parivar aur doston ke saath shaadi ki khushiyon bhari shuruat.",
+                category: "Intro",
+                duration: "Intro 2"
+            },
+            {
+                id: 3,
+                youtubeId: "hY07xpS8j7w",
+                title: "Wedding Highlights & Pre-Wedding Intro - Part 3",
+                description: "Gulshan aur Tannu ke khubsurat aur yaadgar palon ki jhalak.",
+                category: "Intro",
+                duration: "Intro 3"
+            },
+            {
+                id: 4,
+                youtubeId: "_kYXXFd8fXw",
+                title: "Auspicious Beginning & Save The Date - Part 4",
+                description: "Shubh rasmon aur mangal bela ka vishesh amantran.",
+                category: "Intro",
+                duration: "Intro 4"
+            },
+            {
+                id: 5,
+                youtubeId: "dyIp6FOOKCs",
+                title: "Gulshan Weds Tannu - Special Intro - Part 5",
+                description: "19 April 2026 ke shahi vivah utsav ka khaas intro video.",
+                category: "Intro",
+                duration: "Intro 5"
+            },
+            {
+                id: 6,
+                youtubeId: "mu4_9x1sO5Q",
+                title: "Ring Ceremony & Engagement - Do Dilon Ka Milan",
+                description: "Sagai ki khubsurat rasmein, anguthi pehnane ke pal aur parivar ka jashn.",
+                category: "Ring Ceremony",
+                duration: "Ring Ceremony"
+            },
+            {
+                id: 7,
+                youtubeId: "Pt1yF6XsrIY",
+                title: "Haldi & Chak Bhat Rasm - Rangon, Geet aur Aashirwad",
+                description: "Haldi ki khushiyon, paramparik Chak Bhat rasmein aur nanihal paksh ke sneh bhare aashirwad.",
+                category: "Haldi & Chak Bhat",
+                duration: "Haldi & Chak Bhat"
+            },
+            {
+                id: 8,
+                youtubeId: "-PttCJpGj60",
+                title: "Bandori & Nikasi - Shahi Jashn aur Ghodi Chadhayi",
+                description: "Bandori ki mehfil, parivar ka dance aur dulhe raja ki shahi nikasi ke yaadgar pal.",
+                category: "Bandori & Nikasi",
+                duration: "Bandori & Nikasi"
+            },
+            {
+                id: 9,
+                youtubeId: "OVSWRbV6tqI",
+                title: "Royal Barat, Varmala & Pheras Highlights",
+                description: "Dhoom-dham se barat ka swagat, shubh varmala aur pavitra pheron ki rasmein.",
+                category: "Barat & Phere",
+                duration: "Barat & Phere"
+            },
+            {
+                id: 10,
+                youtubeId: "aKQUE5HnzSk",
+                title: "Bhavuk Vidai - Naye Safar Ki Shuruat",
+                description: "Aashirwad aur nam aankhon ke saath naye jeevan ki shuruat.",
+                category: "Vidai",
+                duration: "Vidai"
+            }
+        ];
+
+        // =====================================================================
+        // EASY PHOTO CONFIG: Apni photos/file paths yahan folder ke hisab se add karein
+        // =====================================================================
+        const PHOTO_FOLDERS = [
+            "All Photos",
+            "Couple Portraits",
+            "Bride & Groom",
+            "Haldi & Chak Bhat",
+            "Bandori & Nikasi",
+            "Barat & Phere",
+            "Vidai"
+        ];
+
+        const weddingPhotos = [
+            {
+                id: 1,
+                src: "assets/couple.jpg",
+                folder: "Couple Portraits",
+                caption: "Gulshan & Tannu — Royal Couple Portrait",
+                fallback: createRoyalFallbackDataUri("Couple Portraits")
+            },
+            {
+                id: 2,
+                src: "assets/bride.jpg",
+                folder: "Bride & Groom",
+                caption: "Tannu — Bridal Glow & Traditional Jewellery",
+                fallback: createRoyalFallbackDataUri("Bride Portrait")
+            },
+            {
+                id: 3,
+                src: "assets/groom.jpg",
+                folder: "Bride & Groom",
+                caption: "Gulshan — Safa, Kalgi & Royal Sherwani",
+                fallback: createRoyalFallbackDataUri("Groom Portrait")
+            },
+            {
+                id: 4,
+                src: "assets/couple.jpg",
+                folder: "Haldi & Chak Bhat",
+                caption: "Haldi & Chak Bhat — Family Blessings",
+                fallback: createRoyalFallbackDataUri("Haldi & Chak Bhat")
+            },
+            {
+                id: 5,
+                src: "assets/groom.jpg",
+                folder: "Bandori & Nikasi",
+                caption: "Bandori & Nikasi — Shahi Celebrations",
+                fallback: createRoyalFallbackDataUri("Bandori & Nikasi")
+            },
+            {
+                id: 6,
+                src: "assets/couple.jpg",
+                folder: "Barat & Phere",
+                caption: "Barat & Phere — Sacred Wedding Moments",
+                fallback: createRoyalFallbackDataUri("Barat & Phere")
+            },
+            {
+                id: 7,
+                src: "assets/bride.jpg",
+                folder: "Vidai",
+                caption: "Vidai — Heartfelt Farewell & New Beginning",
+                fallback: createRoyalFallbackDataUri("Vidai")
+            }
+        ];
+
+        const REQUIRED_PASSWORD = "Gulshan@2026";
+        const SESSION_KEY = "gulshan_tannu_unlocked_2026";
+        const VIDEO_CATEGORIES = [
+            "Intro",
+            "Ring Ceremony",
+            "Haldi & Chak Bhat",
+            "Bandori & Nikasi",
+            "Barat & Phere",
+            "Vidai"
+        ];
+
+        let activePage = "wedding";
+        let activeVideoCategory = "Intro";
+        let videoSearchQuery = "";
+        let activePhotoFolder = "All Photos";
+        let photoSearchQuery = "";
+        let filteredPhotosCache = [];
+        let lightboxIndex = 0;
+
+        // DOM References
+        const lockScreen = document.getElementById("lock-screen");
+        const mainPortal = document.getElementById("main-portal");
+        const passwordForm = document.getElementById("password-form");
+        const passwordInput = document.getElementById("password-input");
+        const passwordError = document.getElementById("password-error");
+        const togglePasswordBtn = document.getElementById("toggle-password-visibility");
+        const lockBtn = document.getElementById("lock-btn");
+        const shareBtn = document.getElementById("share-btn");
+        const whatsappShareBtn = document.getElementById("whatsapp-share-btn");
+
+        const invitationPage = document.getElementById("invitation-page");
+        const videosPage = document.getElementById("videos-page");
+        const photosPage = document.getElementById("photos-page");
+
+        const navWeddingBtn = document.getElementById("nav-wedding-btn");
+        const navVideosBtn = document.getElementById("nav-videos-btn");
+        const navPhotosBtn = document.getElementById("nav-photos-btn");
+        const mobileNavWeddingBtn = document.getElementById("mobile-nav-wedding-btn");
+        const mobileNavVideosBtn = document.getElementById("mobile-nav-videos-btn");
+        const mobileNavPhotosBtn = document.getElementById("mobile-nav-photos-btn");
+
+        const videoSearchInput = document.getElementById("video-search-input");
+        const videoCategoryTabsContainer = document.getElementById("video-category-tabs");
+        const videoGrid = document.getElementById("video-grid");
+        const videoEmptyState = document.getElementById("video-empty-state");
+        const videoCountBadge = document.getElementById("video-count-badge");
+
+        const photoSearchInput = document.getElementById("photo-search-input");
+        const photoFolderTabsContainer = document.getElementById("photo-folder-tabs");
+        const photoGrid = document.getElementById("photo-grid");
+        const photoEmptyState = document.getElementById("photo-empty-state");
+        const photoCountBadge = document.getElementById("photo-count-badge");
+
+        const videoModal = document.getElementById("video-modal");
+        const youtubeIframe = document.getElementById("youtube-iframe");
+        const modalTitle = document.getElementById("modal-title");
+        const modalCategory = document.getElementById("modal-category");
+        const closeModalBtn = document.getElementById("close-modal-btn");
+
+        const photoLightbox = document.getElementById("photo-lightbox");
+        const lightboxImage = document.getElementById("lightbox-image");
+        const lightboxFolder = document.getElementById("lightbox-folder");
+        const lightboxCounter = document.getElementById("lightbox-counter");
+        const lightboxCaption = document.getElementById("lightbox-caption");
+        const closeLightboxBtn = document.getElementById("close-lightbox-btn");
+        const lightboxPrevBtn = document.getElementById("lightbox-prev-btn");
+        const lightboxNextBtn = document.getElementById("lightbox-next-btn");
+
+        const toastNotification = document.getElementById("toast-notification");
+        const toastMessage = document.getElementById("toast-message");
+
+        // Switch between Wedding Invitation, Ceremony Videos, and Wedding Photos
+        function switchPage(pageName, updateHash = true) {
+            activePage = ["wedding", "videos", "photos"].includes(pageName) ? pageName : "wedding";
+
+            invitationPage.classList.toggle("hidden", activePage !== "wedding");
+            videosPage.classList.toggle("hidden", activePage !== "videos");
+            photosPage.classList.toggle("hidden", activePage !== "photos");
+
+            const activeDesktopCls = "px-4 py-2 rounded-xl bg-maroon text-goldLight font-semibold text-xs sm:text-sm shadow-sm transition flex items-center gap-1.5";
+            const inactiveDesktopCls = "px-4 py-2 rounded-xl text-maroon hover:bg-white/70 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5";
+            navWeddingBtn.className = activePage === "wedding" ? activeDesktopCls : inactiveDesktopCls;
+            navVideosBtn.className = activePage === "videos" ? activeDesktopCls : inactiveDesktopCls;
+            navPhotosBtn.className = activePage === "photos" ? activeDesktopCls : inactiveDesktopCls;
+
+            const activeMobileCls = "flex-1 py-2 px-2.5 rounded-xl bg-maroon text-goldLight font-semibold text-[11px] shadow-sm transition flex items-center justify-center gap-1 whitespace-nowrap";
+            const inactiveMobileCls = "flex-1 py-2 px-2.5 rounded-xl bg-white/80 text-maroon font-semibold text-[11px] border border-gold/40 transition flex items-center justify-center gap-1 whitespace-nowrap";
+            mobileNavWeddingBtn.className = activePage === "wedding" ? activeMobileCls : inactiveMobileCls;
+            mobileNavVideosBtn.className = activePage === "videos" ? activeMobileCls : inactiveMobileCls;
+            mobileNavPhotosBtn.className = activePage === "photos" ? activeMobileCls : inactiveMobileCls;
+
+            if (updateHash) {
+                const hashMap = { wedding: "#wedding", videos: "#videos", photos: "#photos" };
+                try {
+                    history.replaceState(null, "", hashMap[activePage]);
+                } catch (err) {
+                    window.location.hash = hashMap[activePage];
+                }
+            }
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        navWeddingBtn.addEventListener("click", () => switchPage("wedding"));
+        navVideosBtn.addEventListener("click", () => switchPage("videos"));
+        navPhotosBtn.addEventListener("click", () => switchPage("photos"));
+        mobileNavWeddingBtn.addEventListener("click", () => switchPage("wedding"));
+        mobileNavVideosBtn.addEventListener("click", () => switchPage("videos"));
+        mobileNavPhotosBtn.addEventListener("click", () => switchPage("photos"));
+
+        document.querySelectorAll("[data-switch-page]").forEach((btn) => {
+            btn.addEventListener("click", () => switchPage(btn.getAttribute("data-switch-page")));
+        });
+
+        // Session Auth
+        function checkAuthStatus() {
+            try {
+                if (sessionStorage.getItem(SESSION_KEY) === "true") {
+                    unlockPortal(false);
+                }
+            } catch (err) {
+                console.warn("Session storage unavailable", err);
+            }
+        }
+
+        function unlockPortal(animate = true) {
+            const revealPortal = () => {
+                lockScreen.classList.add("hidden");
+                mainPortal.classList.remove("hidden");
+                renderVideoCategoryTabs();
+                renderVideos();
+                renderPhotoFolderTabs();
+                renderPhotos();
+
+                let initialPage = "wedding";
+                if (window.location.hash === "#videos") initialPage = "videos";
+                if (window.location.hash === "#photos") initialPage = "photos";
+                switchPage(initialPage, false);
+            };
+
+            if (animate) {
+                lockScreen.classList.add("opacity-0");
+                setTimeout(revealPortal, 400);
+            } else {
+                revealPortal();
+            }
+        }
+
+        function lockPortal() {
+            try {
+                sessionStorage.removeItem(SESSION_KEY);
+            } catch (err) {}
+            closeVideoPlayer();
+            closePhotoLightbox();
+            passwordInput.value = "";
+            passwordError.classList.add("hidden");
+            mainPortal.classList.add("hidden");
+            lockScreen.classList.remove("hidden", "opacity-0");
+        }
+
+        passwordForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const entered = passwordInput.value.trim();
+            if (entered === REQUIRED_PASSWORD) {
+                passwordError.classList.add("hidden");
+                try {
+                    sessionStorage.setItem(SESSION_KEY, "true");
+                } catch (err) {}
+                unlockPortal(true);
+            } else {
+                passwordError.classList.remove("hidden");
+                passwordInput.focus();
+            }
+        });
+
+        togglePasswordBtn.addEventListener("click", () => {
+            passwordInput.type = passwordInput.type === "password" ? "text" : "password";
+        });
+
+        lockBtn.addEventListener("click", lockPortal);
+
+        // Video Category Tabs & Grid
+        function renderVideoCategoryTabs() {
+            videoCategoryTabsContainer.innerHTML = "";
+            VIDEO_CATEGORIES.forEach((category) => {
+                const count = weddingVideos.filter((v) => v.category === category).length;
+                const isActive = activeVideoCategory === category;
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = isActive
+                    ? "px-4 py-2.5 rounded-full bg-maroon text-goldLight font-semibold text-xs sm:text-sm shadow-md border border-gold/60 whitespace-nowrap transition flex items-center gap-1.5"
+                    : "px-4 py-2.5 rounded-full bg-white hover:bg-creamDark text-stone-700 font-medium text-xs sm:text-sm border border-gold/40 whitespace-nowrap transition flex items-center gap-1.5";
+
+                btn.innerHTML = `
+                    <span>${category}</span>
+                    <span class="text-[11px] px-1.5 py-0.5 rounded-full ${isActive ? 'bg-gold/20 text-goldLight' : 'bg-stone-100 text-stone-500'}">${count}</span>
+                `;
+                btn.addEventListener("click", () => {
+                    activeVideoCategory = category;
+                    renderVideoCategoryTabs();
+                    renderVideos();
+                });
+                videoCategoryTabsContainer.appendChild(btn);
+            });
+        }
+
+        function renderVideos() {
+            const filtered = weddingVideos.filter((v) => {
+                const matchesCategory = v.category === activeVideoCategory;
+                const q = videoSearchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    v.title.toLowerCase().includes(q) ||
+                    v.category.toLowerCase().includes(q) ||
+                    (v.description && v.description.toLowerCase().includes(q));
+                return matchesCategory && matchesSearch;
+            });
+
+            videoCountBadge.textContent = `Showing ${filtered.length} Video${filtered.length === 1 ? "" : "s"}`;
+            videoGrid.innerHTML = "";
+
+            if (filtered.length === 0) {
+                videoGrid.classList.add("hidden");
+                videoEmptyState.classList.remove("hidden");
+                return;
+            }
+
+            videoGrid.classList.remove("hidden");
+            videoEmptyState.classList.add("hidden");
+            const thumbFallback = createRoyalFallbackDataUri("Watch Video");
+
+            filtered.forEach((video) => {
+                const card = document.createElement("article");
+                card.className = "group bg-white rounded-2xl border border-gold/40 overflow-hidden shadow-sm hover:shadow-xl hover:border-gold transition-all duration-300 cursor-pointer flex flex-col";
+                const thumbUrl = `https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`;
+
+                card.innerHTML = `
+                    <div class="relative aspect-video bg-stone-900 overflow-hidden">
+                        <img
+                            src="${thumbUrl}"
+                            alt="${video.title}"
+                            onerror="this.onerror=null;this.src='${thumbFallback}';"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-95 group-hover:opacity-100"
+                            loading="lazy"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-maroon/90 backdrop-blur-sm text-goldLight text-[11px] font-semibold tracking-wide border border-gold/50 shadow">
+                            ${video.category}
+                        </span>
+                        ${video.duration ? `<span class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-black/80 text-white text-[11px] font-medium">${video.duration}</span>` : ""}
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-14 h-14 rounded-full bg-maroon/90 group-hover:bg-gold text-gold group-hover:text-maroonDark border-2 border-gold flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-all duration-300">
+                                <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between bg-gradient-to-b from-white to-cream/50">
+                        <div>
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-maroon group-hover:text-goldDark transition-colors line-clamp-2 leading-snug">
+                                ${video.title}
+                            </h3>
+                            ${video.description ? `<p class="text-xs text-stone-600 mt-1.5 line-clamp-2 leading-relaxed">${video.description}</p>` : ""}
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-gold/20 flex items-center justify-between text-xs text-stone-500">
+                            <span>Gulshan &amp; Tannu Wedding</span>
+                            <span class="font-semibold text-maroon group-hover:underline">Watch Now &rarr;</span>
+                        </div>
+                    </div>
+                `;
+                card.addEventListener("click", () => openVideoPlayer(video));
+                videoGrid.appendChild(card);
+            });
+        }
+
+        // Photo Folder Tabs & Grid
+        function renderPhotoFolderTabs() {
+            photoFolderTabsContainer.innerHTML = "";
+            PHOTO_FOLDERS.forEach((folder) => {
+                const count = folder === "All Photos"
+                    ? weddingPhotos.length
+                    : weddingPhotos.filter((p) => p.folder === folder).length;
+                const isActive = activePhotoFolder === folder;
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = isActive
+                    ? "px-4 py-2.5 rounded-full bg-maroon text-goldLight font-semibold text-xs sm:text-sm shadow-md border border-gold/60 whitespace-nowrap transition flex items-center gap-1.5"
+                    : "px-4 py-2.5 rounded-full bg-white hover:bg-creamDark text-stone-700 font-medium text-xs sm:text-sm border border-gold/40 whitespace-nowrap transition flex items-center gap-1.5";
+
+                btn.innerHTML = `
+                    <span>${folder}</span>
+                    <span class="text-[11px] px-1.5 py-0.5 rounded-full ${isActive ? 'bg-gold/20 text-goldLight' : 'bg-stone-100 text-stone-500'}">${count}</span>
+                `;
+                btn.addEventListener("click", () => {
+                    activePhotoFolder = folder;
+                    renderPhotoFolderTabs();
+                    renderPhotos();
+                });
+                photoFolderTabsContainer.appendChild(btn);
+            });
+        }
+
+        function renderPhotos() {
+            filteredPhotosCache = weddingPhotos.filter((p) => {
+                const matchesFolder = activePhotoFolder === "All Photos" || p.folder === activePhotoFolder;
+                const q = photoSearchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    p.caption.toLowerCase().includes(q) ||
+                    p.folder.toLowerCase().includes(q);
+                return matchesFolder && matchesSearch;
+            });
+
+            photoCountBadge.textContent = `Showing ${filteredPhotosCache.length} Photo${filteredPhotosCache.length === 1 ? "" : "s"}`;
+            photoGrid.innerHTML = "";
+
+            if (filteredPhotosCache.length === 0) {
+                photoGrid.classList.add("hidden");
+                photoEmptyState.classList.remove("hidden");
+                return;
+            }
+
+            photoGrid.classList.remove("hidden");
+            photoEmptyState.classList.add("hidden");
+
+            filteredPhotosCache.forEach((photo, idx) => {
+                const fallback = photo.fallback || createRoyalFallbackDataUri(photo.folder);
+                const card = document.createElement("article");
+                card.className = "group bg-white rounded-2xl border border-gold/40 overflow-hidden shadow-sm hover:shadow-xl hover:border-gold transition-all duration-300 cursor-pointer flex flex-col";
+
+                card.innerHTML = `
+                    <div class="relative aspect-[4/3] bg-stone-900 overflow-hidden">
+                        <img
+                            src="${photo.src}"
+                            alt="${photo.caption}"
+                            onerror="this.onerror=null;this.src='${fallback}';"
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            loading="lazy"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-maroon/90 backdrop-blur-sm text-goldLight text-[11px] font-semibold tracking-wide border border-gold/50 shadow">
+                            ${photo.folder}
+                        </span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-2 bg-gradient-to-b from-white to-cream/50">
+                        <h3 class="font-serif text-sm sm:text-base font-bold text-maroon group-hover:text-goldDark transition-colors line-clamp-1">
+                            ${photo.caption}
+                        </h3>
+                        <span class="text-xs font-semibold text-goldDark shrink-0">View &rarr;</span>
+                    </div>
+                `;
+                card.addEventListener("click", () => openPhotoLightbox(idx));
+                photoGrid.appendChild(card);
+            });
+        }
+
+        // Video Modal
+        function openVideoPlayer(video) {
+            modalTitle.textContent = video.title;
+            modalCategory.textContent = video.category;
+            youtubeIframe.src = `https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`;
+            videoModal.classList.remove("hidden");
+            videoModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeVideoPlayer() {
+            youtubeIframe.src = "";
+            videoModal.classList.add("hidden");
+            videoModal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        closeModalBtn.addEventListener("click", closeVideoPlayer);
+        videoModal.addEventListener("click", (e) => {
+            if (e.target === videoModal) closeVideoPlayer();
+        });
+
+        // Photo Lightbox Modal with Prev / Next Navigation
+        function renderLightboxSlide() {
+            if (!filteredPhotosCache.length) return;
+            const photo = filteredPhotosCache[lightboxIndex];
+            const fallback = photo.fallback || createRoyalFallbackDataUri(photo.folder);
+            lightboxFolder.textContent = photo.folder;
+            lightboxCounter.textContent = `${lightboxIndex + 1} / ${filteredPhotosCache.length}`;
+            lightboxCaption.textContent = photo.caption;
+            lightboxImage.alt = photo.caption;
+            lightboxImage.onerror = function () {
+                this.onerror = null;
+                this.src = fallback;
+            };
+            lightboxImage.src = photo.src;
+        }
+
+        function openPhotoLightbox(index) {
+            if (!filteredPhotosCache.length) return;
+            lightboxIndex = index;
+            renderLightboxSlide();
+            photoLightbox.classList.remove("hidden");
+            photoLightbox.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closePhotoLightbox() {
+            lightboxImage.src = "";
+            photoLightbox.classList.add("hidden");
+            photoLightbox.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        function showPrevPhoto() {
+            if (!filteredPhotosCache.length) return;
+            lightboxIndex = (lightboxIndex - 1 + filteredPhotosCache.length) % filteredPhotosCache.length;
+            renderLightboxSlide();
+        }
+
+        function showNextPhoto() {
+            if (!filteredPhotosCache.length) return;
+            lightboxIndex = (lightboxIndex + 1) % filteredPhotosCache.length;
+            renderLightboxSlide();
+        }
+
+        closeLightboxBtn.addEventListener("click", closePhotoLightbox);
+        lightboxPrevBtn.addEventListener("click", showPrevPhoto);
+        lightboxNextBtn.addEventListener("click", showNextPhoto);
+        photoLightbox.addEventListener("click", (e) => {
+            if (e.target === photoLightbox) closePhotoLightbox();
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (!videoModal.classList.contains("hidden") && e.key === "Escape") {
+                closeVideoPlayer();
+            } else if (!photoLightbox.classList.contains("hidden")) {
+                if (e.key === "Escape") closePhotoLightbox();
+                if (e.key === "ArrowLeft") showPrevPhoto();
+                if (e.key === "ArrowRight") showNextPhoto();
+            }
+        });
+
+        // Toast & Share Helpers
+        function showToast(msg) {
+            toastMessage.textContent = msg;
+            toastNotification.classList.remove("translate-y-20", "opacity-0");
+            setTimeout(() => {
+                toastNotification.classList.add("translate-y-20", "opacity-0");
+            }, 3200);
+        }
+
+        shareBtn.addEventListener("click", () => {
+            const tempInput = document.createElement("textarea");
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand("copy");
+                showToast("Link copied! WhatsApp par family ko share karein (Password: Gulshan@2026)");
+            } catch (err) {
+                showToast("Browser address bar se link copy karke share karein.");
+            }
+            document.body.removeChild(tempInput);
+        });
+
+        whatsappShareBtn.addEventListener("click", () => {
+            const shareText = `🙏 *Gulshan Weds Tannu (19 April 2026)* 🙏\n\nHamari shaadi ke photos aur videos dekhne ke liye niche diye gaye link par click karein:\n${window.location.href}\n\n🔐 *Family Password:* Gulshan@2026`;
+            const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
+            window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        });
+
+        videoSearchInput.addEventListener("input", (e) => {
+            videoSearchQuery = e.target.value;
+            renderVideos();
+        });
+
+        photoSearchInput.addEventListener("input", (e) => {
+            photoSearchQuery = e.target.value;
+            renderPhotos();
+        });
+
+        window.addEventListener("DOMContentLoaded", checkAuthStatus);
+    </script>
+</body>
+</html>
